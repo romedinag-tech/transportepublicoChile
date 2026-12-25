@@ -10,6 +10,8 @@ Reglas de comparación, declaradas en la página:
 
 Uso: python -X utf8 build/construye_nacional.py
 """
+import sys as _s
+if "--formato-antiguo" not in _s.argv: _s.exit("Desde el 2026-12-25 site/index.html es el tablero nuevo (Generador de tableros, arma_nacional.py). Este generador lo pisaría; para rehacer el antiguo: --formato-antiguo")
 import json, math, os, statistics as st, sys
 from pathlib import Path
 
